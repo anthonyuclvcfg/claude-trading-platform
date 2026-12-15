@@ -2,8 +2,8 @@
   "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
   "name": "american-fox-trading-platform-public",
   "displayName": "American Fox Trading Platform",
-  "version": "1.0.6",
-  "description": "American Fox® Trading Platform provides performance statistics, strategy versions, and historical results across multiple markets. Its AI-managed, self-evolving algorithms study market behavior and price dynamics. Algorithm changes may not improve performance. The plugin supports research and monitoring; it does not execute trades or provide personalized investment advice. Historical results offer context, without guaranteeing future performance, predictive accuracy, or a trading advantage.",
+  "version": "1.0.7",
+  "description": "American Fox® Trading Platform shows strategy versions, performance and trade history across five markets. Its AI-managed, self-evolving algorithms study market behavior. The plugin cannot place trades. Market signals and results are for research only and do not constitute personalized investment advice. American Fox Corporation receives no payment or other compensation for promoting the assets it covers. The company may hold positions in those assets for its own account.",
   "author": {
     "name": "American Fox Corporation",
     "email": "support@americanfox.org",

@@ -2,7 +2,13 @@
 
 Self-Evolving AI Trade Signals
 
-American Fox® Trading Platform provides performance statistics, strategy versions, and historical results across multiple markets. Its underlying automated market analysis system uses AI-managed, self-evolving algorithms to study market behavior and price dynamics, seeking to identify and statistically evaluate potential probabilistic edges through disciplined research, while accounting for uncertainty and the limits of AI-driven prediction. Algorithm changes may not improve performance. The plugin supports research and monitoring; it does not execute trades or provide personalized investment advice. Historical results offer context, without guaranteeing future performance, predictive accuracy, or a trading advantage.
+American Fox® Trading Platform lets you compare strategy versions, performance statistics and historical results across five markets. Its AI-managed, self-evolving algorithms study market behavior and price dynamics. The plugin is read-only and cannot place trades.
+
+## Investment disclosures
+
+Market signals and results are for research only and do not constitute personalized investment advice. Past performance and algorithm updates do not guarantee future results.
+
+American Fox Corporation receives no payment or other compensation for promoting the assets it covers. The company may hold positions in those assets for its own account. Simulated trades in the dashboard do not indicate the company's actual holdings.
 
 ## What you get
 
@@ -40,10 +46,6 @@ Requests go only to www.americanfox.org and contain the market, section, number 
 - Support: https://americanfox.org/signals/support
 - Privacy policy: https://americanfox.org/signals/privacy
 - Terms of service: https://americanfox.org/signals/terms
-
-## Disclaimer
-
-Results are recorded platform results for research and monitoring; each states whether its executions were simulated or recorded. They are informational only, are not investment advice, and do not guarantee future performance.
 
 ## License
 
