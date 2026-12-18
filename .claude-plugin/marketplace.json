@@ -13,7 +13,7 @@
       "displayName": "American Fox Trading Platform",
       "source": "./",
       "description": "American Fox® Trading Platform shows strategy versions, performance and trade history across five markets. Its AI-managed, self-evolving algorithms study market behavior. The plugin cannot place trades. Market signals and results are for research only and do not constitute personalized investment advice. American Fox Corporation receives no payment or other compensation for promoting the assets it covers. The company may hold positions in those assets for its own account.",
-      "version": "1.0.7",
+      "version": "1.0.8",
       "author": {
         "name": "American Fox Corporation",
         "email": "support@americanfox.org",

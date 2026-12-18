@@ -14,7 +14,7 @@ American Fox Corporation receives no payment or other compensation for promoting
 
 - An interactive dashboard inside Claude for CRYPTO, STOCKS, OPTIONS, FOREX and EVENTS.
 - Overall results, Daily results for 7 or 15 days in your time zone, open Positions, Strategy versions with Active days, and detailed closed trades.
-- Results that keep unknown values unavailable instead of showing them as zero, with source timestamps and coverage.
+- Source timestamps and coverage. “No closes” means the source confirmed zero closed trades. Missing data remains unavailable.
 - Two starter commands:
   - `/american-fox-trading-platform-public:daily-results-15-days`: Daily results for the last 15 days in your time zone.
   - `/american-fox-trading-platform-public:crypto-usd-stocks-versions`: CRYPTO results in USD and a comparison of STOCKS strategy versions.
@@ -36,9 +36,11 @@ Ask, for example: *Show Daily results for the last 15 days using my timezone, pr
 
 The plugin adds one connector, `american-fox-public-results`, at `https://www.americanfox.org/signals/claude`. Its single tool, `view_strategies`, is read-only. It returns American Fox's approved public results and displays them in an interactive panel. The connector needs no account, sign-in or API key, and it cannot place orders, move funds, switch accounts, or reveal proprietary rules or credentials.
 
+For 15 calendar days, call `view_strategies` with `{"section":"daily","daily_days":15}` and the requested market. The numeric `daily_days` setting accepts 7 or 15. The `limit` setting controls record count. Use the dates in `no_close_dates` to distinguish days without closes from gaps in coverage.
+
 ## Data and privacy
 
-Requests go only to www.americanfox.org and contain the market, section, number of records and, when known, your time zone. See the privacy policy below.
+Requests go only to www.americanfox.org and can include the market, section, number of records, daily range and your time zone when known. See the privacy policy below.
 
 ## Links
 
